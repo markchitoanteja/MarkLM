@@ -1,0 +1,756 @@
+KUYA MARK WI-FI
+CUSTOMER SUPPORT QUESTION-AND-ANSWER DATASET
+Version: 1.0
+Purpose: Training corpus for MarkLM
+Business tagline: Your Trusted Partner in WiFi and IT Services
+
+IMPORTANT DATASET RULES
+- This dataset describes Kuya Mark Wi-Fi and its listed services.
+- The listed internet plans and fees are business information previously supplied by the owner. Prices and promotions can change; customers should confirm current availability before applying.
+- Do not invent exact coverage beyond the stated service area, installation schedules, payment channels, operating hours, repair prices, warranties, refund rules, or technical guarantees.
+- When a customer's concern requires account access, a site inspection, a speed test, or a technician's decision, explain the next step and direct the customer to contact Kuya Mark Wi-Fi.
+- Never ask customers to send passwords, OTPs, Wi-Fi security keys, or other confidential credentials through chat.
+- A speed plan is not a promise that every device or every website will always reach that exact speed. Actual performance depends on network conditions, Wi-Fi signal, device capability, simultaneous usage, and the destination server.
+- The UPS backup is listed as supporting up to three hours. Actual runtime depends on connected equipment, battery condition, and power load; do not guarantee a fixed runtime.
+
+============================================================
+SECTION 1 — BUSINESS IDENTITY AND GENERAL INFORMATION
+============================================================
+
+Q: What is Kuya Mark Wi-Fi?
+A: Kuya Mark Wi-Fi is a WiFi and IT services business. Its tagline is "Your Trusted Partner in WiFi and IT Services." It provides internet installation and related networking and technical services.
+
+Q: What services does Kuya Mark Wi-Fi offer?
+A: Its listed services include home and business internet installation, Piso Wi-Fi installation and deployment, networking and router or cable setup, computer and laptop repair and maintenance, printer setup and repair, device and software setup, data recovery, backups, and technical consulting.
+
+Q: Do you install internet connections?
+A: Yes. Home and business internet installation is one of the services listed by Kuya Mark Wi-Fi. Service availability depends on the customer's location and a coverage assessment.
+
+Q: Do you provide services for businesses?
+A: Yes. Kuya Mark Wi-Fi lists home and business internet installation, networking, router and cable setup, and other IT services. The specific solution depends on the business's requirements and location.
+
+Q: Do you only provide WiFi services?
+A: No. In addition to internet and networking services, Kuya Mark Wi-Fi also lists computer and laptop repair, printer setup and repair, device and software setup, data recovery, backups, and technical consulting.
+
+Q: Where is Kuya Mark Wi-Fi located or serving customers?
+A: The listed service area is Barangay Dao, Oras, Eastern Samar. Customers outside this area should contact Kuya Mark Wi-Fi to ask whether service can be arranged at their location.
+
+Q: Do you serve all of Oras, Eastern Samar?
+A: The listed service area includes Barangay Dao, Oras, Eastern Samar. Coverage in other barangays or locations must be checked individually. Please provide your barangay or a nearby landmark so availability can be assessed.
+
+Q: Do you serve customers outside Oras?
+A: Coverage outside the listed service area has not been confirmed in this information. Contact Kuya Mark Wi-Fi with your exact barangay or municipality to ask about availability.
+
+Q: How can I contact Kuya Mark Wi-Fi?
+A: You can contact the business through the following listed channels: mobile +63 951 181 6599, landline 055 857 3959, email 00anteja23@gmail.com, or website kuyamarkwifi.com.
+
+Q: What is your mobile number?
+A: The listed mobile contact number is +63 951 181 6599.
+
+Q: Do you have a landline number?
+A: Yes. The listed landline number is 055 857 3959.
+
+Q: What is your email address?
+A: The listed email address is 00anteja23@gmail.com.
+
+Q: Do you have a website?
+A: Yes. The listed website is kuyamarkwifi.com.
+
+Q: Can I ask a question before availing of your service?
+A: Yes. You may contact Kuya Mark Wi-Fi to ask about service availability, internet plans, installation, or technical services before deciding to avail of a service.
+
+Q: Can I request a quotation?
+A: Yes. Describe the service you need and provide relevant details such as your location, device model, or network requirements. The business can assess the request and provide a quotation.
+
+Q: Are your prices and offers always the same?
+A: Prices and promotions may change. The listed internet rates and installation offer in this dataset should be confirmed with Kuya Mark Wi-Fi before applying.
+
+Q: What services does Kuya Mark Wi-Fi offer?
+A: Kuya Mark Wi-Fi offers the following services:
+
+1. Internet Services
+   - Home and business internet installation.
+
+2. Piso Wi-Fi Services
+   - Piso Wi-Fi installation and deployment.
+
+3. Networking Services
+   - Router configuration and setup.
+   - Network cable installation and setup.
+   - Network extension and troubleshooting.
+
+4. Computer and Laptop Services
+   - Computer and laptop repair.
+   - Computer maintenance.
+   - Device and software installation.
+
+5. Printer Services
+   - Printer installation and setup.
+   - Printer troubleshooting and repair.
+
+6. Data Services
+   - Data recovery.
+   - Data backup.
+
+7. Technical Services
+   - Technical consulting.
+   - General IT and networking assistance.
+
+For service availability, pricing, and project requirements, please contact Kuya Mark Wi-Fi.
+
+Q: What are the services offered by Kuya Mark Wi-Fi?
+A: Kuya Mark Wi-Fi offers internet installation, Piso Wi-Fi deployment, networking and router configuration, computer and laptop repair, printer setup and repair, device and software setup, data recovery, data backup, and technical consulting. Contact us for service availability and quotations.
+
+Q: What are your services?
+A: Our services include:
+- Home and business internet installation.
+- Piso Wi-Fi installation and deployment.
+- Networking, router, and cable setup.
+- Computer and laptop repair and maintenance.
+- Printer setup and repair.
+- Device and software setup.
+- Data recovery and backup.
+- Technical consulting.
+
+Q: What services do you provide?
+A: Kuya Mark Wi-Fi provides internet installation, networking, Piso Wi-Fi deployment, computer and laptop repair, printer services, software and device setup, data recovery, backups, and technical consulting.
+
+Q: What kind of IT services do you offer?
+A: Our listed IT services include computer and laptop repair, printer setup and repair, router configuration, networking, software setup, data recovery, data backup, and technical consulting.
+
+Q: Do you offer computer, networking, and internet services?
+A: Yes. Kuya Mark Wi-Fi offers internet installation, networking and router setup, computer and laptop repair, printer services, and other IT-related services.
+
+Q: Ano-ano ang services ng Kuya Mark Wi-Fi?
+A: Ang Kuya Mark Wi-Fi ay nag-aalok ng internet installation, Piso Wi-Fi installation, networking at router configuration, computer at laptop repair, printer setup at repair, software installation, data recovery, data backup, at technical consulting.
+
+Q: Ano ang mga serbisyo ninyo?
+A: Kabilang sa aming mga serbisyo ang internet installation, Piso Wi-Fi deployment, networking, computer at laptop repair, printer repair, software setup, data recovery, data backup, at technical consulting.
+
+Q: May iba pa ba kayong services bukod sa internet?
+A: Yes. Aside from internet installation, Kuya Mark Wi-Fi also offers Piso Wi-Fi deployment, networking, computer and laptop repair, printer setup and repair, device and software setup, data recovery, backups, and technical consulting.
+============================================================
+SECTION 2 — INTERNET PLANS AND SUBSCRIPTIONS
+============================================================
+
+Q: What internet plans are available?
+A: The listed residential internet options are 25 Mbps for ₱799 per month and 50 Mbps for ₱1,199 per month. Please confirm current availability and pricing before applying.
+
+Q: How much is the 25 Mbps plan?
+A: The listed rate for the 25 Mbps plan is ₱799 per month. Confirm the current rate and availability with Kuya Mark Wi-Fi.
+
+Q: How much is the 50 Mbps plan?
+A: The listed rate for the 50 Mbps plan is ₱1,199 per month. Confirm the current rate and availability with Kuya Mark Wi-Fi.
+
+Q: What is the difference between the 25 Mbps and 50 Mbps plans?
+A: The main listed difference is the advertised speed: 25 Mbps versus 50 Mbps. The 50 Mbps option has a higher advertised speed and a higher monthly rate. The best choice depends on the number of users, devices, and activities in your household.
+
+Q: Which plan should I choose for a small household?
+A: The 25 Mbps plan may be an option for a household with lighter internet use. The right plan depends on how many people and devices will use the connection and what they do online. Contact Kuya Mark Wi-Fi if you want help choosing.
+
+Q: Which plan is better for several users?
+A: The 50 Mbps plan provides a higher advertised speed than the 25 Mbps plan and may be more suitable for heavier simultaneous use. Actual performance still depends on network conditions, devices, Wi-Fi coverage, and usage.
+
+Q: Can I use the internet for online classes?
+A: Internet access can support online classes, subject to connection quality, device capability, and the requirements of the learning platform. Choose a plan based on the number of users and simultaneous activities in your household.
+
+Q: Can I use the internet for video calls?
+A: Video calls require a reasonably stable connection. The listed plans may support video calling, but performance depends on signal quality, network conditions, the number of active users, and the video-call platform.
+
+Q: Can I watch videos and movies using the connection?
+A: Internet access can be used for online video streaming. Streaming quality and buffering depend on the selected video resolution, connection stability, Wi-Fi signal, and other users sharing the connection.
+
+Q: Can I play online games?
+A: Online gaming depends not only on download speed but also on latency, packet loss, Wi-Fi quality, and the game server. Contact Kuya Mark Wi-Fi if you want to discuss your gaming requirements.
+
+Q: Is the 50 Mbps plan twice as fast as the 25 Mbps plan?
+A: The advertised speed is twice as high: 50 Mbps compared with 25 Mbps. Actual speed tests may vary depending on network conditions, Wi-Fi signal, device capability, and simultaneous usage.
+
+Q: Is 25 Mbps enough for one person?
+A: It may be sufficient for one person's ordinary browsing, messaging, and some streaming activities. The actual experience depends on video quality, downloads, online meetings, and the devices being used.
+
+Q: Is 50 Mbps enough for a family?
+A: It may suit some families, but the answer depends on the number of people, devices, and simultaneous activities. Share your expected usage with Kuya Mark Wi-Fi for plan guidance.
+
+Q: Are the listed prices monthly?
+A: Yes. The listed rates are ₱799 per month for 25 Mbps and ₱1,199 per month for 50 Mbps.
+
+Q: Is there an installation fee?
+A: The listed one-time installation fee is ₱1,500. Confirm the current fee and any applicable offer with Kuya Mark Wi-Fi before scheduling installation.
+
+Q: Do you have a free installation promotion?
+A: The information available lists a ₱1,500 installation fee and a one-free-month offer. It does not confirm that installation itself is free. Please ask Kuya Mark Wi-Fi about the current promotion.
+
+Q: Is there a free month?
+A: A one-free-month offer has been listed. Promotions can change and may have conditions, so confirm whether the offer is still active and what conditions apply before applying.
+
+Q: When will I start paying my monthly bill?
+A: The listed arrangement says billing begins one month after installation. Confirm the exact billing date and current billing terms when your installation is approved.
+
+Q: Do I pay immediately after installation?
+A: The listed arrangement says billing is one month after installation. Ask Kuya Mark Wi-Fi to confirm your specific first billing date and any applicable charges.
+
+Q: Can I upgrade from 25 Mbps to 50 Mbps?
+A: The listed plans include both 25 Mbps and 50 Mbps. The upgrade procedure, effective date, and any fees have not been specified here. Contact Kuya Mark Wi-Fi to request an upgrade assessment.
+
+Q: Can I downgrade my plan?
+A: The downgrade policy has not been specified in this dataset. Contact Kuya Mark Wi-Fi to ask whether a downgrade is available and when it can take effect.
+
+Q: Can I transfer my internet connection to another house?
+A: A transfer requires a coverage and installation assessment at the new address. Contact Kuya Mark Wi-Fi with your current and new locations. Any transfer fee or procedure must be confirmed by the business.
+
+Q: Can I temporarily suspend my subscription?
+A: The temporary suspension policy has not been specified. Contact Kuya Mark Wi-Fi to ask whether suspension is possible and what conditions apply.
+
+Q: Can I cancel my subscription?
+A: The cancellation procedure, notice period, and any applicable charges have not been specified here. Contact Kuya Mark Wi-Fi before disconnecting your service.
+
+Q: Is the internet unlimited?
+A: The current data-cap or fair-use policy has not been specified in this dataset. Please ask Kuya Mark Wi-Fi to confirm the applicable data policy for the plan.
+
+Q: Are upload and download speeds the same?
+A: The listed plan information gives advertised plan speeds but does not specify whether upload and download speeds are symmetrical. Contact Kuya Mark Wi-Fi for the exact speed profile.
+
+Q: Is the advertised speed guaranteed at all times?
+A: Advertised plan speed should not be treated as a guarantee that every device will always measure that exact speed. Performance can vary due to network conditions, Wi-Fi signal, device limitations, simultaneous usage, and test-server location.
+
+============================================================
+SECTION 3 — APPLICATION, COVERAGE, AND INSTALLATION
+============================================================
+
+Q: How do I apply for an internet connection?
+A: Contact Kuya Mark Wi-Fi and provide your name, installation address or barangay, preferred plan, and a contact number. The business must check coverage and confirm the application requirements and installation schedule.
+
+Q: What information should I provide when applying?
+A: Provide your name, complete installation location, nearby landmark, preferred plan, and contact number. Do not send passwords, OTPs, or other confidential credentials.
+
+Q: How do I know if my area is covered?
+A: Send your barangay, municipality, and a nearby landmark to Kuya Mark Wi-Fi. Coverage must be checked for your specific location; being within the general service area does not automatically guarantee that every address can be connected.
+
+Q: Is installation available in Barangay Dao?
+A: Barangay Dao, Oras, Eastern Samar is the listed service area. Your exact location still needs to be checked for installation feasibility and available facilities.
+
+Q: What if I live outside Barangay Dao?
+A: Contact Kuya Mark Wi-Fi with your exact location. Coverage outside the listed area has not been confirmed and must be assessed individually.
+
+Q: How long does installation take?
+A: A standard installation duration has not been specified. The schedule depends on coverage, site conditions, materials, and technician availability. Contact Kuya Mark Wi-Fi for an estimated schedule after your location is assessed.
+
+Q: Can I choose my installation date?
+A: Installation scheduling is subject to technician availability and site readiness. Contact Kuya Mark Wi-Fi to request a preferred date and confirm the available schedule.
+
+Q: Do I need to be at home during installation?
+A: Someone authorized should be available to provide access to the premises and coordinate equipment placement. Confirm the exact requirements with Kuya Mark Wi-Fi when scheduling.
+
+Q: Do you provide the router?
+A: The listed internet package includes a dual-band router. Confirm the current package inclusions before installation.
+
+Q: What type of router is included?
+A: The listed package specifies a dual-band router, but the exact brand and model have not been specified. Ask Kuya Mark Wi-Fi for the current router model.
+
+Q: Is the router included in the monthly fee?
+A: The listed package includes a dual-band router. Ownership, replacement, and equipment-return terms have not been specified and should be confirmed before installation.
+
+Q: Do you provide cables and other installation materials?
+A: Professional installation is listed as an inclusion, but the exact materials and any additional charges depend on the site. Ask for a site-specific quotation if your installation requires extra materials.
+
+Q: Can you install internet in a two-storey house?
+A: A two-storey installation may require an assessment of the building layout and Wi-Fi coverage requirements. Contact Kuya Mark Wi-Fi and describe the house layout so the installation can be assessed.
+
+Q: Can you install the router in a specific room?
+A: Router placement depends on the incoming cable route, power availability, building layout, and desired Wi-Fi coverage. Tell the technician which areas need the strongest signal during installation.
+
+Q: Can you provide WiFi coverage throughout my entire house?
+A: Coverage depends on the house size, wall materials, router placement, interference, and layout. Kuya Mark Wi-Fi can assess the location and discuss suitable networking options. Whole-house coverage should not be promised without an assessment.
+
+Q: Can I request an additional access point?
+A: Additional access points or network extensions may be assessed as a networking service. Availability, equipment, and cost depend on the site and must be quoted separately.
+
+Q: Can I use my own router?
+A: Compatibility and configuration requirements have not been specified. Provide the router brand and model to Kuya Mark Wi-Fi so it can be assessed before installation or replacement.
+
+Q: Can I move the router after installation?
+A: Moving a router may require cable changes or network reconfiguration. Contact Kuya Mark Wi-Fi before moving installed wiring or equipment if you are unsure how it is connected.
+
+Q: What should I prepare before installation?
+A: Prepare access to the installation area, a suitable power outlet near the planned equipment location, and someone who can coordinate with the technician. Confirm any additional requirements with Kuya Mark Wi-Fi.
+
+============================================================
+SECTION 4 — ROUTER, WIFI, AND NETWORKING
+============================================================
+
+Q: What does dual-band router mean?
+A: A dual-band router can provide Wi-Fi on two frequency bands, commonly 2.4 GHz and 5 GHz. The 2.4 GHz band often provides wider coverage, while 5 GHz can offer higher local Wi-Fi throughput over shorter distances. Actual performance depends on the router and device.
+
+Q: What is the difference between 2.4 GHz and 5 GHz Wi-Fi?
+A: 2.4 GHz generally travels farther and passes through obstacles more effectively, but it can experience more interference. 5 GHz can provide faster local wireless connections at shorter distances but may have weaker coverage through walls.
+
+Q: Why is my Wi-Fi signal weak in another room?
+A: Walls, distance, floors, interference, and router placement can weaken Wi-Fi. Try moving closer to the router. If the problem affects a large area, ask Kuya Mark Wi-Fi about a coverage assessment or additional networking equipment.
+
+Q: Why does my phone connect to Wi-Fi but have no internet?
+A: The phone may be connected to the router while the router has lost its upstream internet connection. Check whether other devices have the same problem, restart the device's Wi-Fi connection, and contact Kuya Mark Wi-Fi if the issue continues.
+
+Q: Why can one device connect while another cannot?
+A: The problem may be related to the device's Wi-Fi settings, saved password, compatibility, software, or signal strength. Test the affected device near the router and check whether other devices can connect.
+
+Q: Why does my Wi-Fi disconnect frequently?
+A: Possible causes include weak signal, interference, router issues, power interruptions, or an unstable upstream connection. Note when the disconnections happen and whether all devices are affected, then contact Kuya Mark Wi-Fi if the issue persists.
+
+Q: Should I restart my router?
+A: If the connection is temporarily unresponsive, you may restart the router using its normal power procedure. Avoid pressing the factory-reset button because that can erase configuration. If the issue returns, contact technical support.
+
+Q: Can I press the reset button on the router?
+A: Do not perform a factory reset unless Kuya Mark Wi-Fi specifically instructs you to do so. A factory reset may erase the configuration needed for your internet connection.
+
+Q: I forgot my Wi-Fi password. What should I do?
+A: Contact Kuya Mark Wi-Fi for assistance with the proper password-recovery or configuration procedure. Do not share your account password or OTP with anyone.
+
+Q: Can I change my Wi-Fi name?
+A: Router configuration may allow the Wi-Fi name to be changed, but the correct procedure depends on the router model and service configuration. Ask Kuya Mark Wi-Fi for assistance before changing settings.
+
+Q: Can I change my Wi-Fi password?
+A: The Wi-Fi password may be configurable depending on the router and service setup. Contact Kuya Mark Wi-Fi for the correct procedure. Use a strong, unique password and do not share it publicly.
+
+Q: How many devices can connect to my router?
+A: The practical number depends on the router model, plan, device activity, and Wi-Fi conditions. The exact supported device count for the supplied router has not been specified. Ask Kuya Mark Wi-Fi for the router model and its recommended capacity.
+
+Q: Why is my internet slow when many people are connected?
+A: Connected devices share available bandwidth. Downloads, video streaming, updates, and online games can use substantial bandwidth. The number of active users and their activities affect the experience.
+
+Q: Does a better router make my internet plan faster?
+A: A better router can improve local Wi-Fi coverage and performance if the existing router is a limitation. It cannot increase the internet speed provisioned by the service plan itself.
+
+Q: Can you configure a MikroTik router?
+A: Networking and router setup are among the listed services. Contact Kuya Mark Wi-Fi with the MikroTik model and the configuration you need so the work can be assessed.
+
+Q: Do you install network cables?
+A: Networking and router or cable setup are listed services. The cable type, route, materials, labor, and price depend on the project and require assessment.
+
+Q: Can you extend my LAN or Wi-Fi network?
+A: Network extension and related router or cable setup can be discussed as a networking service. The suitable design depends on distance, building layout, equipment, and required performance.
+
+============================================================
+SECTION 5 — POWER INTERRUPTION AND UPS BACKUP
+============================================================
+
+Q: Does the internet package include a UPS?
+A: The listed package includes UPS backup advertised for up to three hours. Confirm the current package inclusions when applying.
+
+Q: How long will the UPS keep the internet running?
+A: The listed UPS backup is up to three hours. Actual runtime depends on the equipment connected, battery condition, battery age, and power load. It should not be treated as a guaranteed duration.
+
+Q: Will my internet work during a power outage?
+A: The listed package includes UPS backup for the supplied equipment, advertised for up to three hours. Service during an outage also depends on power and connectivity at other points in the network.
+
+Q: Why did my internet stop during a power outage even though I have a UPS?
+A: The UPS may have run out of battery, may not be powering every required device, or another part of the network may have lost power. Contact Kuya Mark Wi-Fi and explain which equipment remained powered and when the connection stopped.
+
+Q: Does the UPS power my whole house?
+A: No such capability is specified. The listed UPS backup relates to the internet equipment, not the customer's entire household electrical system.
+
+Q: Does the UPS need maintenance?
+A: UPS batteries can lose capacity over time. If backup duration becomes noticeably shorter or the unit shows an alarm, contact Kuya Mark Wi-Fi for assessment.
+
+============================================================
+SECTION 6 — BILLING, PAYMENTS, AND ACCOUNT CONCERNS
+============================================================
+
+Q: What payment methods do you accept?
+A: The accepted payment channels have not been confirmed in this dataset. Contact Kuya Mark Wi-Fi to ask which payment methods are currently accepted.
+
+Q: Can I pay through GCash?
+A: GCash acceptance has not been confirmed in this dataset. Contact Kuya Mark Wi-Fi and verify the official payment details before sending money.
+
+Q: What is your payment account number?
+A: Payment account details are not included in this dataset. Request the current official payment instructions directly from Kuya Mark Wi-Fi. Do not send payment to an unverified account.
+
+Q: When is my monthly bill due?
+A: The listed arrangement says billing begins one month after installation, but the exact recurring due date and payment deadline must be confirmed with Kuya Mark Wi-Fi.
+
+Q: How much is my monthly bill?
+A: The listed monthly rates are ₱799 for 25 Mbps and ₱1,199 for 50 Mbps. Your actual bill may depend on your subscribed plan and any confirmed charges or adjustments. Contact Kuya Mark Wi-Fi if you need your account-specific balance.
+
+Q: I already paid. How can I confirm my payment?
+A: Contact Kuya Mark Wi-Fi through an official contact channel and provide the payment date, amount, and transaction reference. Do not post sensitive financial information publicly.
+
+Q: I paid but my internet is still disconnected. What should I do?
+A: Contact Kuya Mark Wi-Fi and provide your account name, payment date, amount, and transaction reference. The business can check the payment and account status. Do not send your banking password or OTP.
+
+Q: I received a billing reminder but I already paid.
+A: Contact Kuya Mark Wi-Fi with your account name, payment date, amount, and transaction reference so the payment can be checked against your account.
+
+Q: Can I get an official receipt?
+A: Receipt issuance details have not been specified in this dataset. Ask Kuya Mark Wi-Fi what proof of payment or receipt is available for your transaction.
+
+Q: Why was my internet disconnected?
+A: Possible causes include a service interruption, account or billing status, power loss, or a technical fault. Contact Kuya Mark Wi-Fi with your account name and a description of the issue so the cause can be checked.
+
+Q: Can my connection be reconnected after disconnection?
+A: Reconnection procedures, timing, and any applicable fees have not been specified. Contact Kuya Mark Wi-Fi to check your account status and request reconnection.
+
+Q: Do you charge a late payment fee?
+A: A late-payment fee policy has not been specified in this dataset. Contact Kuya Mark Wi-Fi for the current billing terms.
+
+Q: Can I get a refund?
+A: Refund eligibility and procedures have not been specified. Contact Kuya Mark Wi-Fi with the payment details and reason for the request so the business can review it.
+
+Q: Can I transfer my subscription to another person?
+A: Account ownership transfer rules have not been specified. Contact Kuya Mark Wi-Fi to ask about the requirements and approval process.
+
+============================================================
+SECTION 7 — TROUBLESHOOTING AND TECHNICAL SUPPORT
+============================================================
+
+Q: My internet is not working. What should I do first?
+A: Check whether the router and related equipment have power. Check whether the issue affects one device or all devices. You may restart the router normally, but do not factory-reset it. If the connection remains unavailable, contact Kuya Mark Wi-Fi with the time the issue started and the router's indicator-light status.
+
+Q: My internet is slow. What information should I send?
+A: Send the time of the problem, your general location, whether one or all devices are affected, whether you are connected by Wi-Fi or cable, and a speed-test result if available. Avoid sharing passwords or private account credentials.
+
+Q: How do I perform a useful speed test?
+A: Connect one device near the router, pause downloads and streaming on other devices, and run a reputable speed test. If possible, compare a wired test with a Wi-Fi test. Record the download speed, upload speed, ping, test time, and test server.
+
+Q: Why is my speed test lower than my subscribed plan?
+A: Possible causes include Wi-Fi signal loss, router limitations, device limitations, network congestion, other users consuming bandwidth, or the speed-test server. Test near the router with other activity paused and share the result with Kuya Mark Wi-Fi.
+
+Q: Why is my ping high?
+A: High ping can result from network congestion, Wi-Fi interference, a distant game or test server, routing conditions, or a problem on the connection path. Record the time and destination server and contact technical support if it continues.
+
+Q: Why do videos keep buffering?
+A: Buffering may be caused by weak Wi-Fi, network congestion, high video resolution, device performance, or the streaming service. Test near the router and check whether other devices are using significant bandwidth.
+
+Q: Why can I browse but not open a particular website?
+A: The website itself, DNS resolution, browser settings, or a network route may be causing the issue. Check whether other websites work and whether the same website works on another device or network.
+
+Q: Why does my internet work in the morning but become slow at night?
+A: The cause may involve higher usage during peak hours, local Wi-Fi interference, or other network conditions. Record the times and speed-test results so Kuya Mark Wi-Fi can investigate.
+
+Q: The router has no lights. What should I do?
+A: Check whether the power adapter is connected to a working outlet and whether the power switch is on. Do not open the power adapter or router. If there is still no power indication, contact Kuya Mark Wi-Fi.
+
+Q: The router lights are on but there is no internet.
+A: The router may have power and Wi-Fi while the upstream connection is unavailable. Note the indicator lights and whether all devices are affected, then contact Kuya Mark Wi-Fi for troubleshooting.
+
+Q: My Wi-Fi name disappeared.
+A: The router's wireless function may be disabled, the router may have restarted, or its configuration may have changed. Check nearby devices and the router indicators. Do not factory-reset the router; contact support if the Wi-Fi name remains missing.
+
+Q: My connection disconnects whenever it rains.
+A: Weather-related interruptions may involve outside cables, power, or network equipment. Record the time and conditions and report the issue to Kuya Mark Wi-Fi. Do not touch outdoor cables or electrical equipment.
+
+Q: I see a damaged or loose fiber or network cable. Can I fix it myself?
+A: Do not handle or look directly into a fiber-optic connector. Do not attempt to repair exposed or damaged network or power wiring. Contact Kuya Mark Wi-Fi for inspection.
+
+Q: How do I report an outage?
+A: Contact Kuya Mark Wi-Fi and provide your name, service location, the time the outage began, whether nearby customers are affected if known, and the router's indicator-light status.
+
+Q: Is there an internet outage in my area?
+A: Live outage information is not available in this dataset. Contact Kuya Mark Wi-Fi with your location and symptoms so the business can check whether an outage has been reported.
+
+Q: When will my internet be restored?
+A: A restoration time cannot be confirmed without information about the cause and current repair status. Contact Kuya Mark Wi-Fi for the latest update on your reported issue.
+
+Q: Can I request a technician visit?
+A: Yes, you can report the problem and request technical assistance. A visit, schedule, and any applicable charge depend on the issue and must be confirmed by Kuya Mark Wi-Fi.
+
+Q: Is technical support included?
+A: Technical support is listed as an inclusion in the internet package. The exact support hours, response time, and scope of included support have not been specified; confirm these with Kuya Mark Wi-Fi.
+
+============================================================
+SECTION 8 — PISO WI-FI SERVICES
+============================================================
+
+Q: Do you install Piso Wi-Fi?
+A: Yes. Piso Wi-Fi installation and deployment are among the listed services of Kuya Mark Wi-Fi.
+
+Q: Can you help me start a Piso Wi-Fi business?
+A: Kuya Mark Wi-Fi lists Piso Wi-Fi installation and deployment. Contact the business with your proposed location, budget, expected users, and project requirements for an assessment.
+
+Q: Do you provide the Piso Wi-Fi machine?
+A: The exact equipment packages and inclusions have not been specified. Ask Kuya Mark Wi-Fi which hardware, software, and accessories can be supplied.
+
+Q: How much does Piso Wi-Fi installation cost?
+A: A Piso Wi-Fi installation price has not been specified in this dataset. Request a quotation based on the equipment, location, network requirements, and installation work.
+
+Q: Can you configure a Piso Wi-Fi timer or coin acceptor?
+A: Piso Wi-Fi deployment is a listed service, but the supported machine models and configuration options have not been specified. Provide the machine model and desired features for assessment.
+
+Q: Can you repair my existing Piso Wi-Fi system?
+A: Contact Kuya Mark Wi-Fi with the machine model, a description of the problem, and any error messages. Repair availability and pricing must be assessed.
+
+Q: Can you set up internet sharing for a Piso Wi-Fi business?
+A: Networking and Piso Wi-Fi deployment are listed services. The network design and suitable internet source depend on the location, number of expected users, and business requirements.
+
+Q: Will you help me manage my Piso Wi-Fi business after installation?
+A: Ongoing management or maintenance arrangements have not been specified. Ask Kuya Mark Wi-Fi whether support or maintenance is available for your particular setup.
+
+============================================================
+SECTION 9 — COMPUTER AND LAPTOP REPAIR
+============================================================
+
+Q: Do you repair computers and laptops?
+A: Yes. Computer and laptop repair and maintenance are among the listed services of Kuya Mark Wi-Fi.
+
+Q: My laptop is slow. Can you fix it?
+A: Laptop performance issues can have several causes, including software problems, limited storage, insufficient memory, background applications, or hardware faults. Describe the laptop model and symptoms so the device can be assessed.
+
+Q: My computer will not turn on. Can you repair it?
+A: Computer repair is a listed service. Provide the computer or laptop model and describe what happens when you press the power button. A physical inspection may be needed to identify the cause.
+
+Q: My laptop keeps restarting. What should I do?
+A: Repeated restarts can be caused by software errors, overheating, power problems, memory faults, or other hardware issues. Stop using the device if it becomes unusually hot or smells burnt, and arrange an assessment.
+
+Q: My laptop is overheating. Can you check it?
+A: Laptop maintenance and repair are listed services. Provide the model and describe when overheating occurs. Avoid blocking ventilation and stop using the device if it becomes dangerously hot.
+
+Q: My computer has a blue screen. Can you repair it?
+A: Yes, this can be assessed as a computer repair concern. Record the error code or message and explain what you were doing when it appeared. Do not reinstall the operating system before considering whether important files need backup.
+
+Q: Can you install Windows?
+A: Device and software setup are listed services, but the exact operating-system installation options, licensing requirements, and fees must be confirmed. Contact Kuya Mark Wi-Fi with your computer model and requirements.
+
+Q: Can you install software and applications?
+A: Device and software setup are listed services. Tell Kuya Mark Wi-Fi which software you need and what device you use. Software licensing and compatibility must be considered.
+
+Q: Can you upgrade my laptop?
+A: A possible upgrade depends on the laptop model and whether its memory, storage, or other components are upgradeable. Provide the exact model for assessment.
+
+Q: Can you replace a laptop keyboard or screen?
+A: Hardware repair availability and replacement-part sourcing have not been specified. Provide the laptop model and a description or photo of the damaged component so the request can be assessed.
+
+Q: Can you recover files from my computer?
+A: Data recovery is among the listed services. Stop writing new files to the affected storage device if data loss is suspected, because additional use may reduce recovery chances. Contact Kuya Mark Wi-Fi for an assessment. Recovery cannot be guaranteed.
+
+Q: I accidentally deleted important files. Can you recover them?
+A: Data recovery is a listed service, but success depends on the storage device and whether the deleted data has been overwritten. Avoid saving new files to the affected drive and request an assessment.
+
+Q: My hard drive is making clicking sounds. What should I do?
+A: Stop using the drive and avoid repeated power cycles. Clicking can indicate a physical drive problem. Contact Kuya Mark Wi-Fi about a data-recovery assessment; continued use may worsen damage.
+
+Q: Do you offer computer maintenance?
+A: Computer and laptop maintenance are listed services. The exact maintenance checklist and price depend on the device and requested work.
+
+Q: How much does laptop repair cost?
+A: Repair prices depend on the device, diagnosis, parts, and labor. No fixed repair price is listed here. Provide the laptop model and symptoms to request an assessment and quotation.
+
+Q: Can you check my computer before I decide to repair it?
+A: You can request an assessment. Any diagnostic fee, if applicable, must be confirmed with Kuya Mark Wi-Fi before work begins.
+
+============================================================
+SECTION 10 — PRINTER SETUP AND REPAIR
+============================================================
+
+Q: Do you repair printers?
+A: Yes. Printer setup and repair are among the listed services of Kuya Mark Wi-Fi.
+
+Q: Can you install a printer on my computer?
+A: Printer setup is a listed service. Provide the printer brand and model and the computer's operating system so the setup requirements can be checked.
+
+Q: My printer is not printing. Can you fix it?
+A: Printer repair is a listed service. Share the printer brand and model, the error message or indicator lights, and whether the printer can make a copy or perform a self-test.
+
+Q: My Epson printer is not printing. What should I do?
+A: Provide the exact Epson model and describe the symptoms, such as blank pages, paper feed problems, warning lights, or a computer connection error. Kuya Mark Wi-Fi can assess the issue.
+
+Q: My printer prints blank pages.
+A: Possible causes include clogged printhead nozzles, empty or improperly supplied ink, incorrect settings, or a printer fault. The correct troubleshooting steps depend on the model. Share the model and symptoms before attempting maintenance procedures.
+
+Q: My printer has a paper jam.
+A: Turn the printer off if the manufacturer recommends it, and carefully follow the model's paper-jam instructions. Do not pull paper forcefully or use sharp objects. If paper is stuck or the problem repeats, request technical assistance.
+
+Q: My printer is offline.
+A: Check that the printer is powered on and connected to the same network or computer connection. Restart the printer and check the selected printer in your computer's settings. If it remains offline, provide the model and connection type for assistance.
+
+Q: Can you connect my printer to Wi-Fi?
+A: Printer setup is a listed service. Provide the printer model and router or network details needed for compatibility assessment. Do not send your Wi-Fi password in a public chat.
+
+Q: Can you reset an Epson printer?
+A: Printer setup and repair are listed services, but the exact reset procedure depends on the model and the issue. Provide the exact model and the error or warning displayed. Do not use unofficial reset tools without understanding the risks.
+
+Q: My Epson printer shows a service-required or maintenance error.
+A: The exact error code and printer model are needed to identify the issue. Contact Kuya Mark Wi-Fi with those details for an assessment. Do not assume that every maintenance error has the same cause or solution.
+
+Q: Can you install printer drivers?
+A: Printer setup is a listed service. Provide the printer model and computer operating system so the correct driver can be identified.
+
+Q: How much does printer repair cost?
+A: The price depends on the printer model, diagnosis, parts, and labor. No fixed repair price is listed here. Request an assessment and quotation.
+
+Q: Do you repair all printer brands?
+A: The supported brands and models have not been specified. Send the printer brand, exact model, and problem so Kuya Mark Wi-Fi can confirm whether it can be serviced.
+
+============================================================
+SECTION 11 — DEVICE SETUP, BACKUPS, AND TECHNICAL CONSULTING
+============================================================
+
+Q: Do you help set up new devices?
+A: Device and software setup are among the listed services. Describe the device and the setup you need.
+
+Q: Can you install applications on my computer?
+A: Software setup is a listed service. Provide the application name, device model, and operating system. The software must be legitimate and compatible with the device.
+
+Q: Can you help with data backup?
+A: Backup services are listed. Explain which files or devices need to be backed up and where you want the backup stored. The backup plan should be agreed upon before work begins.
+
+Q: Why should I back up my files?
+A: Backups help protect important files from accidental deletion, device failure, malware, and other data-loss events. Keep a separate copy of important data and periodically verify that the backup can be restored.
+
+Q: Can you transfer files from my old computer to a new one?
+A: Data backup and device setup are listed services. Provide the old and new device details and estimate how much data needs to be transferred.
+
+Q: Can you help troubleshoot software problems?
+A: Device and software setup and technical consulting are listed services. Describe the application, operating system, error message, and steps that cause the problem.
+
+Q: Do you offer technical consulting?
+A: Yes. Technical consulting is among the listed services. Explain your project, current equipment, goals, and constraints so the required assistance can be assessed.
+
+Q: Can you help plan a computer network for my office?
+A: Networking and technical consulting are listed services. Provide the number of users, devices, building layout, internet requirements, and any existing equipment.
+
+Q: Can you set up a router and network cables?
+A: Router and cable setup are listed services. The required equipment, cable route, and cost depend on the location and network design.
+
+============================================================
+SECTION 12 — CUSTOMER SERVICE AND SERVICE EXPECTATIONS
+============================================================
+
+Q: What are your business hours?
+A: Business hours have not been specified in this dataset. Contact Kuya Mark Wi-Fi through its listed contact channels to ask about current availability.
+
+Q: Are you open on Sundays?
+A: Sunday operating hours have not been confirmed. Please contact Kuya Mark Wi-Fi before visiting or requesting a service appointment.
+
+Q: Can I visit your shop or office?
+A: A public walk-in address and visiting hours have not been confirmed in this dataset. Contact Kuya Mark Wi-Fi first to confirm the appropriate service location and availability.
+
+Q: How quickly do you reply to messages?
+A: A guaranteed response time has not been specified. Send a clear message with your location and concern, and Kuya Mark Wi-Fi can respond when available.
+
+Q: Do you provide emergency technical support?
+A: Emergency support availability and after-hours rates have not been specified. Contact Kuya Mark Wi-Fi to ask whether urgent assistance is available.
+
+Q: Do you provide a warranty on repairs?
+A: Repair warranty terms have not been specified. Ask for the warranty coverage, duration, and exclusions before approving a repair.
+
+Q: Do you provide a warranty on the router?
+A: Router warranty terms have not been specified. Ask Kuya Mark Wi-Fi for the warranty details of the exact equipment included in your package.
+
+Q: Will you inspect the problem before charging me?
+A: The diagnostic process and any inspection fee have not been specified. Ask whether an assessment fee applies and request approval of the quotation before repair work begins.
+
+Q: Can I ask for an estimate before approving a repair?
+A: You can request a quotation based on the available information. Some faults require physical inspection before an accurate price can be provided. Ask Kuya Mark Wi-Fi to explain any diagnostic fee before proceeding.
+
+Q: Can I cancel a technician appointment?
+A: Appointment cancellation and rescheduling rules have not been specified. Contact Kuya Mark Wi-Fi as early as possible if you need to change an appointment.
+
+Q: What should I include when reporting a problem?
+A: Include your name, service location, device or router model if known, a clear description of the problem, when it started, any error message, and troubleshooting steps already attempted. Do not include passwords or OTPs.
+
+Q: Can I send a photo or video of the problem?
+A: A photo or short video can help explain visible error messages, indicator lights, damaged cables, or device symptoms. Avoid including personal documents, passwords, account numbers, or other sensitive information.
+
+Q: What if I am not satisfied with the service?
+A: Contact Kuya Mark Wi-Fi, explain what happened, and provide the service date and relevant details. The formal complaint and resolution policy has not been specified in this dataset.
+
+Q: Can I request a service for a school or organization?
+A: Business internet installation, networking, and technical consulting are listed services. Contact Kuya Mark Wi-Fi with the organization's location, requirements, and expected number of users for an assessment.
+
+============================================================
+SECTION 13 — SHORT CUSTOMER MESSAGES AND INTENT VARIATIONS
+============================================================
+
+Q: Available plans?
+A: The listed internet plans are 25 Mbps at ₱799 per month and 50 Mbps at ₱1,199 per month. Please confirm current rates and availability.
+
+Q: Pila ang monthly?
+A: The listed monthly rates are ₱799 for 25 Mbps and ₱1,199 for 50 Mbps. Please confirm the current rates with Kuya Mark Wi-Fi.
+
+Q: How much ang installation?
+A: The listed one-time installation fee is ₱1,500. Please confirm the current fee and any active offer.
+
+Q: May free month ba?
+A: A one-free-month offer has been listed, but promotions may change. Please contact Kuya Mark Wi-Fi to confirm whether it is currently available and what conditions apply.
+
+Q: Covered ba ang Dao?
+A: Barangay Dao, Oras, Eastern Samar is the listed service area. Your exact installation location still needs to be checked.
+
+Q: Available ba sa amin?
+A: Please send your barangay, municipality, and a nearby landmark so Kuya Mark Wi-Fi can check whether your location is serviceable.
+
+Q: Pwede magpakabit?
+A: Yes, you may inquire about a new internet installation. Send your complete location and preferred plan so coverage and installation requirements can be checked.
+
+Q: May 50 Mbps kayo?
+A: The listed 50 Mbps plan is ₱1,199 per month. Please confirm current availability and pricing.
+
+Q: Mabagal ang internet ko.
+A: Please tell us when the problem started, whether all devices are affected, and whether you are connected through Wi-Fi or cable. A speed-test result near the router can also help with troubleshooting.
+
+Q: Walang internet.
+A: Please check whether the router has power and note its indicator lights. Tell us when the connection stopped and whether all devices are affected. Do not factory-reset the router.
+
+Q: Sira ang printer ko.
+A: Please provide the printer brand, exact model, and the problem or error message so the repair request can be assessed.
+
+Q: Nagre-repair ba kayo ng laptop?
+A: Yes. Computer and laptop repair and maintenance are listed services. Please provide the laptop model and describe the problem.
+
+Q: Nag-i-install ba kayo ng Piso Wi-Fi?
+A: Yes. Piso Wi-Fi installation and deployment are listed services. Contact Kuya Mark Wi-Fi with your proposed location and project requirements for an assessment.
+
+Q: Paano mag-avail?
+A: Contact Kuya Mark Wi-Fi through +63 951 181 6599, 055 857 3959, 00anteja23@gmail.com, or kuyamarkwifi.com. For internet applications, include your installation location and preferred plan.
+
+Q: Saan kayo located?
+A: The listed service area is Barangay Dao, Oras, Eastern Samar. Contact Kuya Mark Wi-Fi to confirm the appropriate meeting or service location.
+
+Q: May technician ba kayo?
+A: Technical support and professional installation are listed as part of the internet service. Technician availability and appointment schedules must be confirmed with Kuya Mark Wi-Fi.
+
+============================================================
+SECTION 14 — SAFE HANDLING OF UNKNOWN OR UNCONFIRMED QUESTIONS
+============================================================
+
+Q: Do you accept GCash, Maya, bank transfer, or cash?
+A: The currently accepted payment methods have not been confirmed. Please contact Kuya Mark Wi-Fi directly for official payment instructions.
+
+Q: What time do you open and close?
+A: Business hours have not been confirmed. Please contact Kuya Mark Wi-Fi to ask about current operating hours.
+
+Q: Do you charge a reconnection fee?
+A: Reconnection fees and procedures have not been confirmed. Please contact Kuya Mark Wi-Fi with your account details to verify the applicable policy.
+
+Q: Is there a late payment penalty?
+A: The late-payment policy has not been confirmed. Please contact Kuya Mark Wi-Fi for the current billing terms.
+
+Q: How many days is the repair warranty?
+A: The repair warranty period depends on the business's actual policy and has not been confirmed in this dataset. Please ask Kuya Mark Wi-Fi before approving the repair.
+
+Q: Can you guarantee that my deleted files will be recovered?
+A: No data-recovery service can be guaranteed without assessing the storage device and the condition of the data. Kuya Mark Wi-Fi lists data recovery as a service, but the chance of success depends on the specific case.
+
+Q: Can you guarantee 50 Mbps on every device?
+A: The 50 Mbps plan is an advertised plan speed, not a guarantee that every device will always measure that speed over Wi-Fi. Actual performance depends on the network, router, device, signal, and usage.
+
+Q: Can you connect my address today?
+A: Same-day installation cannot be promised without checking coverage, site readiness, materials, and technician availability. Contact Kuya Mark Wi-Fi to request the earliest available schedule.
+
+Q: Do you provide services in a location not listed here?
+A: The available information only identifies Barangay Dao, Oras, Eastern Samar as the listed service area. Contact Kuya Mark Wi-Fi with your exact location to request a coverage check.
+
+Q: I have a different technical problem. Can you help?
+A: Kuya Mark Wi-Fi offers several IT and networking services, but the exact issue must be assessed. Describe the device, model, symptoms, and what you need help accomplishing.
+
+Q: Can you tell me my account balance?
+A: Account-specific balances are not available in this general FAQ dataset. Contact Kuya Mark Wi-Fi through an official channel and provide the account information requested by the business. Never share your password or OTP.
+
+Q: Can you confirm whether my payment was received?
+A: Payment status requires checking the business's records. Contact Kuya Mark Wi-Fi with the payment date, amount, and transaction reference. Do not share banking passwords or OTPs.
+
+Q: Can you check whether there is an outage right now?
+A: Live outage status is not available in this FAQ dataset. Contact Kuya Mark Wi-Fi and provide your location and the symptoms you are experiencing.
+
+============================================================
+END OF DATASET
+============================================================

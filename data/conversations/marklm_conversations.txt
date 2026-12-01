@@ -1,0 +1,380 @@
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:00:38 PM
+============================================================
+
+CUSTOMER:
+What services do you offer?
+
+MARKLM:
+I'm sorry, but I don't have reliable information to answer that question. Please contact Kuya Mark Wi-Fi directly for assistance.
+
+RETRIEVAL INFORMATION:
+Matched: False
+Matched FAQ: No reliable FAQ match
+Similarity Score: 0.33749616900569945
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:00:49 PM
+============================================================
+
+CUSTOMER:
+How much is the installation fee?
+
+MARKLM:
+The installation fee is ₱1,500. Please confirm the current fee and any active offer.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: How much ang installation?
+Similarity Score: 0.5678962341488502
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:00:59 PM
+============================================================
+
+CUSTOMER:
+What internet plans do you offer?
+
+MARKLM:
+The available internet plans are 25 Mbps for ₱799 per month and 50 Mbps for ₱1,199 per month. Please confirm current availability and pricing before applying.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: What internet plans are available?
+Similarity Score: 0.49532711649088546
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:01:43 PM
+============================================================
+
+CUSTOMER:
+good day
+
+MARKLM:
+I'm sorry, but I don't have reliable information to answer that question. Please contact Kuya Mark Wi-Fi directly for assistance.
+
+RETRIEVAL INFORMATION:
+Matched: False
+Matched FAQ: No reliable FAQ match
+Similarity Score: 0.15443264026722844
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:01:56 PM
+============================================================
+
+CUSTOMER:
+Hello
+
+MARKLM:
+I'm sorry, but I don't have reliable information to answer that question. Please contact Kuya Mark Wi-Fi directly for assistance.
+
+RETRIEVAL INFORMATION:
+Matched: False
+Matched FAQ: No reliable FAQ match
+Similarity Score: 0.11070673912763596
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:10:03 PM
+============================================================
+
+CUSTOMER:
+What services do you offer?
+
+MARKLM:
+Our listed IT services include computer and laptop repair, printer setup and repair, router configuration, networking, software setup, data recovery, data backup, and technical consulting.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: What kind of IT services do you offer?
+Similarity Score: 0.4380680682512207
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:10:29 PM
+============================================================
+
+CUSTOMER:
+how much for printer repair?
+
+MARKLM:
+Printer repair is a listed service. Please share the printer brand and model, the error message or indicator lights, and whether the printer can make a copy or perform a self-test.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: My printer is not printing. Can you fix it?
+Similarity Score: 0.4521478682314148
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:11:21 PM
+============================================================
+
+CUSTOMER:
+how much is your installation fee for internet service?
+
+MARKLM:
+The listed one-time installation fee is ₱1,500. Confirm the current fee and any applicable offer with Kuya Mark Wi-Fi before scheduling installation.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: Is there an installation fee?
+Similarity Score: 0.5128143157219682
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:11:43 PM
+============================================================
+
+CUSTOMER:
+do you have products?
+
+MARKLM:
+I'm sorry, but I don't have reliable information to answer that question. Please contact Kuya Mark Wi-Fi directly for assistance.
+
+RETRIEVAL INFORMATION:
+Matched: False
+Matched FAQ: No reliable FAQ match
+Similarity Score: 0.20724593416940446
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:12:20 PM
+============================================================
+
+CUSTOMER:
+do you fix electric fans?
+
+MARKLM:
+I'm sorry, but I don't have reliable information to answer that question. Please contact Kuya Mark Wi-Fi directly for assistance.
+
+RETRIEVAL INFORMATION:
+Matched: False
+Matched FAQ: No reliable FAQ match
+Similarity Score: 0.2865687964385299
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:13:03 PM
+============================================================
+
+CUSTOMER:
+can I upgrade my internet?
+
+MARKLM:
+The information provided does not address whether you can upgrade your internet. If you have specific details about your internet service, please provide them, and I will assist you further.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: Can you upgrade my laptop?
+Similarity Score: 0.48554455027102505
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:13:28 PM
+============================================================
+
+CUSTOMER:
+what are your internet plans?
+
+MARKLM:
+The listed internet plans are 25 Mbps at ₱799 per month and 50 Mbps at ₱1,199 per month. Please confirm current rates and availability.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: Available plans?
+Similarity Score: 0.4664419143007807
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:14:06 PM
+============================================================
+
+CUSTOMER:
+if I choose 25 mbps and upgrade to 50 mbps later, is it possible?
+
+MARKLM:
+Yes, you can upgrade from 25 Mbps to 50 Mbps. The upgrade procedure, effective date, and any fees have not been specified here. Contact Kuya Mark Wi-Fi to request an upgrade assessment.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: Can I upgrade from 25 Mbps to 50 Mbps?
+Similarity Score: 0.7082486384898206
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:20:30 PM
+============================================================
+
+CUSTOMER:
+test
+
+MARKLM:
+I'm sorry, but I don't have reliable information to answer that question. Please contact Kuya Mark Wi-Fi directly for assistance.
+
+RETRIEVAL INFORMATION:
+Matched: False
+Matched FAQ: No reliable FAQ match
+Similarity Score: 0.28093111273232313
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:20:53 PM
+============================================================
+
+CUSTOMER:
+What services does Kuya Mark Wi-Fi offer?
+
+MARKLM:
+Kuya Mark Wi-Fi offers the following services: Wi-Fi connectivity, mobile data, and internet service.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: What services does Kuya Mark Wi-Fi offer?
+Similarity Score: 0.8638239060746269
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:21:17 PM
+============================================================
+
+CUSTOMER:
+do you install piso wifi?
+
+MARKLM:
+Yes. Piso Wi-Fi installation and deployment are among the listed services of Kuya Mark Wi-Fi.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: Do you install Piso Wi-Fi?
+Similarity Score: 0.6345437022310199
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:21:29 PM
+============================================================
+
+CUSTOMER:
+list of services
+
+MARKLM:
+I'm sorry, but I don't have reliable information to answer that question. Please contact Kuya Mark Wi-Fi directly for assistance.
+
+RETRIEVAL INFORMATION:
+Matched: False
+Matched FAQ: No reliable FAQ match
+Similarity Score: 0.36085387586436796
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:35:05 PM
+============================================================
+
+CUSTOMER:
+What services does Kuya Mark Wi-Fi offer?
+
+MARKLM:
+Kuya Mark Wi-Fi offers the following services: Wi-Fi connectivity, home network, and internet service.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: What services does Kuya Mark Wi-Fi offer?
+Similarity Score: 0.8638239060746269
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:35:16 PM
+============================================================
+
+CUSTOMER:
+What internet plans do you offer?
+
+MARKLM:
+The available internet plans are 25 Mbps for ₱799 per month and 50 Mbps for ₱1,199 per month. Please confirm current availability and pricing before applying.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: What internet plans are available?
+Similarity Score: 0.49305861019900754
+
+============================================================
+
+
+============================================================
+MARKLM CONVERSATION
+Date: 2026-12-01 08:35:21 PM
+============================================================
+
+CUSTOMER:
+How much is the installation fee?
+
+MARKLM:
+The installation fee is ₱1,500. Please confirm the current fee.
+
+RETRIEVAL INFORMATION:
+Matched: True
+Matched FAQ: How much ang installation?
+Similarity Score: 0.5661999322731498
+
+============================================================
+
